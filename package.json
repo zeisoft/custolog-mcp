@@ -1,0 +1,16 @@
+{
+  "name": "custolog-mcp",
+  "version": "1.0.0",
+  "description": "Stdio bridge to the Custolog custody law MCP server at https://custolog.com/mcp",
+  "license": "MIT",
+  "author": "Zeisoft",
+  "homepage": "https://custolog.com/developers/",
+  "repository": { "type": "git", "url": "git+https://github.com/zeisoft/custolog-mcp.git" },
+  "mcpName": "com.custolog/custody-laws",
+  "type": "module",
+  "bin": { "custolog-mcp": "dist/index.js" },
+  "files": ["dist"],
+  "engines": { "node": ">=18" },
+  "scripts": { "build": "tsc" },
+  "devDependencies": { "@types/node": "^26.6.10", "typescript": "^7.0.2" }
+}
